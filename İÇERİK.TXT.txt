@@ -1,0 +1,96 @@
+# Masaüstü Uygulama Taslağı: Dijital Asistan (gyrdla Assistant)
+
+## Uygulama Özeti
+**Amaç:** Ahsen Gülşah'a dijital varlıklarını yönetme, projelerini organize etme, içerik planlaması ve dosya arşivleme konularında asistanlık yapacak bir masaüstü uygulama sunmak.
+
+**Teknoloji:**
+- Qt Designer ile UI
+- Python (PyQt5) ile backend
+- VS Code üzerinde geliştirme
+
+---
+
+## Modül 1: Hesap Yöneticisi
+**Amacı:** Aktif ve pasif tüm hesapları listeleyip, durumlarını (aktif/kapalı/yedeklendi) takip etmek ve yönetmek.
+
+### Özellikler:
+- Hesapları gruplandırma (kişisel, iş, sosyal, üyelik)
+- Eylem durumu (kapalı, yedeklendi, aktif)
+- Giriş bilgilerini şifreli not olarak tutabilme (opsiyonel)
+- İlgili dosyaların yedeğini gösterme
+- Veri indirme yönlendirmeleri
+
+**UI:**
+- Sol panel: Kategori filtresi
+- Orta panel: Hesap listesi (QTableWidget)
+- Sağ panel: Seçili hesap için detaylar, eylemler (indirme, silme, not)
+
+---
+
+## Modül 2: Proje Yöneticisi
+**Amacı:** İş/proje takibini sağlayan, tamamlanma süreci boyunca aşamaları yöneten sistem
+
+### Özellikler:
+- Proje başlığı, açıklama, proje türü (video, içerik, bilimsel, sanat, vs)
+- Aşamalar: Fikir → Plan → Üretim → Yayın → Arşiv
+- Zaman takibi (deadline, oluşturulma, son düzenleme)
+- "İlham notları" alanı
+- Medya/evrak ekleyebilme
+
+**UI:**
+- Sol panel: Proje filtreleri
+- Orta panel: Kart/kutu görünümde projeler
+- Sağ panel: Seçili proje detayları ve zaman çizelgesi
+
+---
+
+## Modül 3: İçerik Planlayıcı
+**Amacı:** Video, dans, sosyal medya içeriklerini platformlara göre planlamak
+
+### Özellikler:
+- İçerik türü seçimi (dans, kişisel, bilimsel, sanat)
+- Platform (Instagram, X, YouTube)
+- Planlanan tarih, yayın durumu
+- Dosya yükleme ve açıklama metni
+
+**UI:**
+- Takvim görünümü (QCalendarWidget)
+- Liste görünümü (yayın durumu filtresi)
+
+---
+
+## Modül 4: Arşiv ve Veri İndirme Yöneticisi
+**Amacı:** Google Fotoğraflar, Instagram ve diğer kaynaklardan veri indirip belirli klasörlere arşivleme
+
+### Özellikler:
+- API yönlendirmeleri (Data Download tool)
+- Dosya ve klasör yönetimi
+- Etiketleme sistemi (fotoğraf, video, belge vb)
+
+**UI:**
+- Kaynak seçimi (dropdown)
+- Talimatlar ve butonlar
+- İndirilenler klasör görünümü
+
+---
+
+## Modül 5: Ana Panel ve Eylem Planı
+**Amacı:** Tüm modüllere bağlantı sunan ana merkez ve yapılacaklar listesi
+
+### Özellikler:
+- Günlük görevler
+- Modüllere hızlı erişim
+- Hedef takibi
+- Bildirimler
+
+**UI:**
+- Sol: Modüllere geçiş butonları
+- Orta: Günlük görevler (QListWidget)
+- Sağ: Hedef & motivasyon alanı ("bugünkü amacın")
+
+---
+
+## Sonraki Adım
+1. Qt Designer ile her modül için UI'ları oluşturacağız.
+2. .ui dosyalarını .py’ye dönüştüreceğiz.
+3. Ana bir Python dosyasından tüm modülleri yöneteceğiz.

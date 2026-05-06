@@ -1,0 +1,26 @@
+{
+    "last_goal_check": "2025-04-16",
+    "about": "gfdgdfdgfdg",
+    "social_links": [],
+    "accounts": [
+        {
+            "platform": "ss",
+            "username": "ss",
+            "category": "Sosyal Medya",
+            "last_interaction": "2000-01-01",
+            "status": "Arşivlendi",
+            "notes": "ss"
+        }
+    ],
+    "projects": [
+        {
+            "name": "instagram story indirme ",
+            "category": "Kişisel",
+            "status": "Planlama",
+            "start": "2025-04-15",
+            "end": "2025-04-16",
+            "priority": "Yüksek",
+            "progress": "55%"
+        }
+    ]
+}
